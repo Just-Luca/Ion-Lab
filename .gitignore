@@ -1,5 +1,5 @@
 .vscode
+notes.txt
 *.exe
 *.env
 *.venv
-*.txt
